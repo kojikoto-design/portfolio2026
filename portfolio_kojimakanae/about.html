@@ -14,29 +14,40 @@
     <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Yuji+Hentaigana+Akebono&family=Zen+Kaku+Gothic+New&family=Zen+Old+Mincho&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- header -->
+<!-- header -->
 <header id="header" class="header">
     <nav class="header__nav">
         <ul class="header__list">
-            <li class="header__item"><a class="header__link" href="index.html"><img src="./images/rogo_kojikoto_white2 1.svg" alt="ロゴ"></a></li>
-            <li class="header__item"><a class="header__link" href="index.html">Home</a></li>
-            <li class="header__item"><a class="header__link" href="about.html">About</a></li>
-            <li class="header__item"><a class="header__link" href="works.html">Works</a></li>
+            <li class="header__item">
+                <a class="header__link" href="index.html"><img src="./images/rogo_kojikoto_white.svg" alt="ロゴ"></a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="index.html">Home</a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="about.html">About</a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="works.html">Works</a>
+            </li>
         </ul>
-        <a class="header__sns" href="">
-            <img src="./images/ig.png" alt="インスタグラムアイコン">
-        </a>
+        <a class="header__sns" href=""><img src="./images/ig.png" alt="インスタグラムアイコン"></a>
     </nav>
-
     <!-- SP MENU -->
     <div class="header__hamburger">
         <span></span>
     </div>
-    <nav class="header__nav--sp">
+    <nav class="header__nav header__nav--sp">
         <ul class="header__sp-list">
-            <li class="header__sp-item"><a href="index.html">Home</a></li>
-            <li class="header__sp-item"><a href="about.html">About</a></li>
-            <li class="header__sp-item"><a href="works.html">Works</a></li>
+            <li class="header__sp-item">
+                <a href="index.html">Home</a>
+            </li>
+            <li class="header__sp-item">
+                <a href="about.html">About</a>
+            </li>
+            <li class="header__sp-item">
+                <a href="works.html">Works</a>
+            </li>
         </ul>
         <div class="header__sp-footer">
             <p>小さな出会いが、<br>新しい何かのはじまりになりますように。</p>
@@ -45,98 +56,95 @@
         </div>
     </nav>
 </header>
-
 <!-- topic -->
 <div class="topic">
-    <h1>About</h1>
-    <p>KOJIKOTOについて</p>
+    <h2 class="topic__title">About</h2>
+    <p class="topic__subtitle">KOJIKOTOについて</p>
 </div>
-
 <!-- profile -->
 <section id="profile" class="profile">
     <div class="profile__content">
         <img class="profile__image" src="./images/profile.png" alt="プロフィールイラスト">
-        <div class="profile__txt-eria">
-            <h2 class="profile__topic">KOJIKOTO design</h2>
-            <h3 class="profile__topic">こじこ</h3>
-            <div class="about__txt">
-                <p>
-                    1994年生まれ。<br>任天堂が生んだ名作たちと同じ時代を育ちました。
-                </p>
-                <p>
-                    接客業で培った、相手の想いや小さな変化に気づく力。
-                </p>
-                <p>
-                    その経験を活かし見た目の美しさだけでなくその先にいる人の<br>想いや目的まで大切にしたデザインを目指しています。
-                </p>
+        <div class="profile__text-area">
+            <h4 class="profile__topic">KOJIKOTO design</h4>
+            <h3 class="profile__name">こじこ</h3>
+            <div class="profile__text">
+                <p>1994年生まれ。<br>任天堂が生んだ名作たちと同じ時代を育ちました。</p>
+                <p>接客業で培った、相手の想いや小さな変化に気づく力。</p>
+                <p>その経験を活かし見た目の美しさだけでなくその先にいる人の<br>想いや目的まで大切にしたデザインを目指しています。</p>
                 <p>一人ひとりの個性やまだ気づいていない魅力を見つけ、ひとつの形に。<br>そんなデザインをお客様と一緒につくっていきたいと考えています。</p>
             </div>
         </div>
     </div>
 </section>
-
 <!-- history -->
 <section id="history" class="history">
-    <h2><span>H</span>istory</h2>
+    <h3 class="section-topic"><span class="section-topic__initial">H</span>istory</h3>
     <ol class="history__list">
         <li class="history__item">
-            <h3 class="history__topic">接客業から始まったキャリア<span>CAREER</span></h3>
-            <p class="history__txt">大学では家庭科の教員免許取得を目指して学んでいましたが、<br>アルバイトで経験した接客業の楽しさに魅了され、卒業後は接客の道へ。<br>飲食店では副店長を務め、社員とアルバイトの間をつなぐ、<br>いわば「橋渡し役」としてお店を支えてきました。</p>
+            <h4 class="history__topic">接客業から始まったキャリア<span class="history__label">CAREER</span></h4>
+            <p class="history__text">大学では家庭科の教員免許取得を目指して学んでいましたが、<br>アルバイトで経験した接客業の楽しさに魅了され、卒業後は接客の道へ。<br>飲食店では副店長を務め、社員とアルバイトの間をつなぐ、<br>いわば「橋渡し役」としてお店を支えてきました。</p>
         </li>
         <li class="history__item">
-            <h3 class="history__topic">暮らしの変化と新しい気づき<span>TURNING POINT</span></h3>
-            <p class="history__txt">その後はオーナーの右腕として、複数店舗の運営にも携わりました。<br>長男の出産とコロナ禍をきっかけに飲食業を離れ、約3年間、事務職を経験。</p>
-            <p>子育てに向き合う日々の中で、<br>「子育てだけでなく、自分自身も何かに挑戦し続けたい」<br>「息子たちに、働くかっこいい母ちゃんの背中を見せたい」<br>という想いが少しずつ大きくなっていきました。</p>
+            <h4 class="history__topic">暮らしの変化と新しい気づき<span class="history__label">TURNING POINT</span></h4>
+            <p class="history__text">その後はオーナーの右腕として、複数店舗の運営にも携わりました。<br>長男の出産とコロナ禍をきっかけに飲食業を離れ、約3年間、事務職を経験。</p>
+            <p class="history__text">子育てに向き合う日々の中で、<br>「子育てだけでなく、自分自身も何かに挑戦し続けたい」<br>「息子たちに、働くかっこいい母ちゃんの背中を見せたい」<br>という想いが少しずつ大きくなっていきました。</p>
         </li>
         <li class="history__item">
-            <h3 class="history__topic">デザインとの出会い<span>DESIGN</span></h3>
-            <p class="history__txt">もともと整理整頓や美術が好きで、建築家の両親や美術大学出身の兄の影響もあり幼い頃からものづくりやデザインが身近にある環境で育ちました。<br>そんな自分の好きなこととこれまでの経験がつながるように出会ったのがWebデザイン。<br>次男の育休中にスクールで学び始め、Webデザイナーとしての一歩を踏み出しました。</p>
+            <h4 class="history__topic">デザインとの出会い<span class="history__label">DESIGN</span></h4>
+            <p class="history__text">もともと整理整頓や美術が好きで、建築家の両親や美術大学出身の兄の影響もあり幼い頃からものづくりやデザインが身近にある環境で育ちました。<br>そんな自分の好きなこととこれまでの経験がつながるように出会ったのがWebデザイン。<br>次男の育休中にスクールで学び始め、Webデザイナーとしての一歩を踏み出しました。</p>
         </li>
     </ol>
 </section>
-
 <!-- personality -->
 <section id="personality" class="personality">
-    <dl>
-        <dt>性格・特徴</dt>
-        <dd>共感力高め。<br>相手の気持ちを想像するのが得意<br>好奇心旺盛！気になったら即行動<br>忘れっぽさはメモ魔でカバー</dd>
-        <dt>好きなもの</dt>
-        <dd>お笑い（銀シャリ・天才ピアニスト）<br>映画（ピクサー作品・キングスマン）<br>読書（原田マハ）<br>美術（アンリ・ルソー）</dd>
-        <dt>日常のこと</dt>
-        <dd>整理整頓好き。<br>ゴミ屋敷のお片付けをしてみたい<br>息子に誘われてマイクラデビュー！<br>もちろんゲーム内でも整理整頓担当</dd>
+    <h3 class="section-topic"><span class="section-topic__initial">P</span>ersonality</h3>
+    <dl class="personality__list">
+        <dt class="personality__term">性格・特徴</dt>
+        <dd class="personality__description">
+            共感力高め。<br>相手の気持ちを想像するのが得意<br>好奇心旺盛！気になったら即行動<br>忘れっぽさはメモ魔でカバー
+        </dd>
+
+        <dt class="personality__term">好きなもの</dt>
+        <dd class="personality__description">
+            お笑い（銀シャリ・天才ピアニスト）<br>映画（ピクサー作品・キングスマン）<br>読書（原田マハ）<br>美術（アンリ・ルソー）
+        </dd>
+        <dt class="personality__term">日常のこと</dt>
+        <dd class="personality__description">
+            整理整頓好き。<br>ゴミ屋敷のお片付けをしてみたい<br>息子に誘われてマイクラデビュー！<br>もちろんゲーム内でも整理整頓担当
+        </dd>
     </dl>
 </section>
-
 <!-- story -->
-<section>
-    <ol>
-        <li>
-            <img src="./images/kk-2.jpg" alt="ロゴ">
-            <p>KOJIKOTOのロゴには、<br>これまでの経験や出会い、<br>そして大切にしていきたい想いを込めています。<br>「KK」は本名のイニシャル。</p>
+<section id="story" class="story">
+    <h3 class="section-topic"><span class="section-topic__initial">S</span>tory</h3>
+    <ol class="story__list">
+        <li class="story__item">
+            <img class="story__image" src="./images/kk-2.jpg" alt="ロゴ">
+            <p class="story__text">KOJIKOTOのロゴには、<br>これまでの経験や出会い、<br>そして大切にしていきたい想いを込めています。<br>「KK」は本名のイニシャル。</p>
         </li>
-        <li>
-            <img src="./images/banboo2-2.jpg" alt="竹林">
-            <p>ロゴ全体のシルエットは、<br>出身地の特産品でもある竹をモチーフにしています。<br>まっすぐ伸びる竹が持つ成長・しなやかさ・強さに、<br>自分自身も学び続け、お客様と共に成長していきたい<br>という想いを重ねました。</p>
+        <li class="story__item">
+            <img class="story__image" src="./images/banboo2-2.jpg" alt="竹林">
+            <p class="story__text">ロゴ全体のシルエットは、<br>出身地の特産品でもある竹をモチーフにしています。<br>まっすぐ伸びる竹が持つ成長・しなやかさ・強さに、<br>自分自身も学び続け、お客様と共に成長していきたい<br>という想いを重ねました。</p>
         </li>
-        <li>
-            <img src="./images/river-2.jpg" alt="鴨川">
-            <p>下部の鴨川には、<br>ゆったりと流れる水のようにお客様に寄り添い、<br>長く続くご縁を大切にしたい<br>という願いを込めています。</p>
+        <li class="story__item">
+            <img class="story__image" src="./images/river-2.jpg" alt="鴨川">
+            <p class="story__text">下部の鴨川には、<br>ゆったりと流れる水のようにお客様に寄り添い、<br>長く続くご縁を大切にしたい<br>という願いを込めています。</p>
         </li>
-        <li>
-            <img src="./images/sons-2.jpg" alt="息子たち">
-            <p>右下のテラゾーパーツは、<br>KOJIKOTOのデザインの象徴。<br>異なるかけらが集まり美しい模様をつくるように、<br>人との出会いやご縁も大切に積み重ねていきたい<br>という想いを表しています。<br>実は、そのテラゾーを彩るかけらの色は、<br>息子たちの誕生日カラー。<br>大切な存在への想いも、ロゴの中に込めています。</p>
+        <li class="story__item">
+            <img class="story__image" src="./images/sons-2.jpg" alt="息子たち">
+            <p class="story__text">右下のテラゾーパーツは、<br>KOJIKOTOのデザインの象徴。<br>異なるかけらが集まり美しい模様をつくるように、<br>人との出会いやご縁も大切に積み重ねていきたい<br>という想いを表しています。<br>実は、そのテラゾーを彩るかけらの色は、<br>息子たちの誕生日カラー。<br>大切な存在への想いも、ロゴの中に込めています。</p>
         </li>
-        <li>
-            <img src="./images/kyoto-2.jpg" alt="京都の風景">
-            <p>線色には、<br>京都の静かな朝や夕暮れを思わせるネイビーを。<br>凛とした存在感と、<br>洗練された印象の中にも温かさを感じられる<br>色を選びました。</p>
+        <li class="story__item">
+            <img class="story__image" src="./images/kyoto-2.jpg" alt="京都の風景">
+            <p class="story__text">線色には、<br>京都の静かな朝や夕暮れを思わせるネイビーを。<br>凛とした存在感と、<br>洗練された印象の中にも温かさを感じられる<br>色を選びました。</p>
         </li>
-        <li>
-            <img src="./images/end-2.jpg" alt="着物の女性">
-            <p>これまでの経験も、出会いも、ご縁も。<br>ひとつひとつが今の自分を形づくる大切なかけら。<br>これからもその一つひとつを大切に、<br>KOJIKOTOらしく歩んでいきたいと思います。</p>
+        <li class="story__item">
+            <img class="story__image" src="./images/end-2.jpg" alt="着物の女性">
+            <p class="story__text">これまでの経験も、出会いも、ご縁も。<br>ひとつひとつが今の自分を形づくる大切なかけら。<br>これからもその一つひとつを大切に、<br>KOJIKOTOらしく歩んでいきたいと思います。</p>
         </li>
     </ol>
 </section>
-
 <!-- footer -->
 <footer id="footer" class="footer">
     <div class="footer__in">
@@ -172,3 +180,4 @@
     </div>
 </footer>
 </body>
+</html>
