@@ -94,6 +94,10 @@ mainVisual
     display: block;
 }
 
+.main-visual__bg{
+    width: 100%;
+}
+
 .main-visual__logo{
     position: absolute;
     width: 200px;
@@ -112,6 +116,12 @@ mainVisual
     transform: translateX(-50%);
 }
 
+.main-visual__scroll{
+    background-color: var(--primary-color);
+    text-align: center;
+    position: relative;
+}
+
 .main-visual__txt {
     font-family: "Zen Old Mincho", serif;
     color: var(--primary-text-color);
@@ -121,21 +131,11 @@ mainVisual
     transform: translateX(-50%);
 }
 
-.main-visual__scroll{
-    background-color: var(--primary-color);
-    text-align: center;
-    position: relative;
-}
-
-.main__terrazzo{
-    width: 693px;
-}
-
 .main-visual__scroll-txt{
     color: var(--primary-text-color);
     font-size: 20px;
     position: absolute;
-    top: -16%;
+    top: -20%;
     left: 50%;
     transform: translateX(-50%);
 }
@@ -151,6 +151,14 @@ mainVisual
 
 .yellow__parts{
     width: 19px;
+    position: absolute;
+    top: -5%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.main__terrazzo{
+    width: 48%;
 }
 
 /*===========
@@ -178,6 +186,12 @@ about
     display: flex;
     flex-direction: column;
     gap: 24px;
+}
+
+.about__btn {
+    display: block;
+    width: fit-content;
+    margin: 21px 15% 0 auto;
 }
 
 /*===========
@@ -238,6 +252,12 @@ works
     border-radius: 2px;
 }
 
+.works__btn {
+    display: block;
+    width: fit-content;
+    margin: 92px auto 0;
+}
+
 /*===========
 contact
 ===========*/
@@ -260,19 +280,44 @@ contact
 .contact-form__label{
     font-size: 20px;
     font-weight: 600;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.contact-form__label span{
+    font-size: 16px;
 }
 
 .contact-form__input{
     width: 58%;
 	border: none;
 	border-radius: 2px;
+    background: #ffffff;
+    padding: 8px 16px;
+    font-size: 16px;
+}
+
+.contact-form__input::placeholder{
+    color: #D9D9D9;
+}
+
+.submit {
+    text-align: center;
+    margin-top: 80px;
 }
 
 /*===========
 footer
 ===========*/
-.footer {
-    background-color: var(--secondaly-color);
+.footer{
+    background-image: url(../images/footer_bg.svg);
+    background-repeat: no-repeat;
+}
+
+.footer__in{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .footer__txt{
@@ -316,7 +361,28 @@ footer
     margin-top: 32px;
 }
 
+.copy{
+    color: var(--primary-text-color);
+    font-family: "Marcellus", serif;
+    text-align: center;
+    font-size: 12px;
+    padding: 16px;
+    background-color: var(--secondaly-color);
+}
 
+.footer__logo,
+.footer__nav {
+    border-right: 1px solid var(--primary-text-color);
+}
 
-
-
+.about,
+.skills,
+.works,
+.contact {
+    background-image:
+        url("../images/terrazzo_bg.svg"),
+        url("../images/terrazzo_bg.svg");
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: 80px auto, 80px auto;
+}
