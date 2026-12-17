@@ -53,6 +53,17 @@ section{
     color: var(--primary-text-color);
     background-color: var(--primary-color);
     border-radius: 2px;
+    transition: transform 0.4s ease, box-shadow 0.2s ease;
+    border: 1px solid var(--primary-color);
+}
+
+/* btn hover */
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(32, 55, 68, 0.2);
+    background-color: #EFEEEC;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
 }
 
 /* 下層ページ見出し */
