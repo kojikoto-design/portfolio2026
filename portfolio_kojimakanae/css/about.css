@@ -1,0 +1,181 @@
+@charset "utf-8";
+/*===========
+profile
+===========*/
+.profile{
+    padding-top: 0;
+}
+
+.profile__image{
+    width: 27.4%;
+    margin: 106px 11.7% 59px 6.4%;
+}
+
+.profile__in{
+    max-width: 1000px;
+    margin: 80px auto;
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile__topic{
+    font-size: 13px;
+}
+
+.profile__name{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.profile__txt{
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profile__txt span{
+    margin-bottom: 40px;
+}
+
+/*===========
+history
+===========*/
+.history__in{
+    max-width: 1000px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.history__list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
+    margin-top: 80px;
+}
+
+.history__item{
+    display: flex;
+    width: 63.7%;
+    border-radius: 2px;
+    padding: 40px;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(20px, 4vw, 60px);
+    border-radius: 2px;
+    box-shadow:inset 1px 1px 2px rgba(255, 255, 255, 0.3),
+    inset -1px -1px 2px rgba(215, 214, 212, 0.5),
+    -5px 5px 10px rgba(215, 214, 212, 0.2),
+    5px -5px 10px rgba(215, 214, 212, 0.2),
+    -5px -5px 10px rgba(255, 255, 255, 0.9),
+    5px 5px 13px rgba(215, 214, 212, 0.9);
+}
+
+.history__topic{
+    font-weight: 700;
+    font-family: "Zen Old Mincho",serif;
+    line-height: 1.8;
+    white-space: nowrap;
+}
+
+.history__label{
+    color: var(--primary-color);
+    font-size: 12px;
+}
+
+.history__num{
+    font-family: "The Nautigal",serif;
+    font-size: 128px;
+    line-height: 1;
+    margin-left: -120px;
+    margin-top: -20px;
+    color: rgba(0, 0, 0, 0.1);
+}
+
+.history__txt{
+    max-width: 552px;
+}
+
+.history__txt span{
+    display: block;
+    padding-bottom: 16px;
+}
+
+/*===========
+personality
+===========*/
+.personality__list{
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.personality__in{
+    max-width: 1000px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.personality__img{
+    width: 100%;
+}
+
+.personality__topic{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Zen Old Mincho",serif;
+    text-align: center;
+}
+
+.personality__content{
+    max-width: 94.4%;
+}
+
+.personality__details span{
+    font-weight: 600;
+}
+
+.personality__point {
+    position: relative;
+    padding-left: 16px;
+}
+
+.personality__point::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #FFD900;
+}
+
+/*===========
+story
+===========*/
+
+.story__list{
+    margin: 80px auto;
+}
+
+.story__item{
+    display: flex;
+    align-items: center;
+    gap: 10%;
+}
+
+.story__img{
+    width: 50%;
+}
+
+.story__txt{
+    font-family: "Zen Old Mincho",serif;
+    line-height: 3;
+    width: 50%;
+    padding-right: 10%;
+}

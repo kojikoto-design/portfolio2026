@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kojikoto design</title>
+    <!-- reset css -->
+    <link rel="stylesheet" href="./css/destyle.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/works.css">
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=The+Nautigal:wght@400;700&family=Yuji+Hentaigana+Akebono&family=Zen+Kaku+Gothic+New&family=Zen+Old+Mincho&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- header -->
+<header id="header" class="header">
+    <nav class="header__nav">
+        <ul class="header__list">
+            <li class="header__item">
+                <a class="header__link" href="index.html"><img src="./images/rogo_kojikoto_white.svg" alt="ロゴ"></a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="index.html">Home</a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="about.html">About</a>
+            </li>
+            <li class="header__item">
+                <a class="header__link" href="works.html">Works</a>
+            </li>
+        </ul>
+        <a class="header__sns" href=""><img src="./images/ig.png" alt="インスタグラムアイコン"></a>
+    </nav>
+    <!-- SP MENU -->
+    <div class="header__hamburger">
+        <span></span>
+    </div>
+    <nav class="header__nav header__nav--sp">
+        <ul class="header__sp-list">
+            <li class="header__sp-item">
+                <a href="index.html">Home</a>
+            </li>
+            <li class="header__sp-item">
+                <a href="about.html">About</a>
+            </li>
+            <li class="header__sp-item">
+                <a href="works.html">Works</a>
+            </li>
+        </ul>
+        <div class="header__sp-footer">
+            <p>小さな出会いが、<br>新しい何かのはじまりになりますように。</p>
+            <a href=""><img src="./images/ig.png" alt="インスタグラムアイコン"></a>
+            <a href=""><img src="./images/mail.png" alt="メールアイコン"></a>
+        </div>
+    </nav>
+</header>
+<!-- topic -->
+<div class="topic">
+    <h2 class="topic__title">Works</h2>
+    <p class="topic__subtitle">制作実績</p>
+</div>
+<main class="main__area">
+    <!-- filter -->
+    <ul class="filter">
+        <li><button data-filter="all">All</button></li>
+        <li><button data-filter="website">Website</button></li>
+        <li><button data-filter="banner">Banner</button></li>
+    </ul>
+    <!-- works list -->
+    <div class="works__content">
+        <ul class="works__list">
+            <li class="works__item" data-category="banner">
+                <div class="works__card">
+                    <a href="works-detail01.html">
+                        <img class="works__img" src="./images/mockup01.png" alt="ハンバーガーバナー">
+                        <div class="works__hover">
+                            <p class="works__topic">ハンバーガーショップ「デラックスバーガー」<br>SNS掲載用新商品告知バナー</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+            <li class="works__item" data-category="banner">
+                <div class="works__card">
+                    <a href="works-detail02.html">
+                        <img class="works__img" src="./images/mockup02.png" alt="アイスクリームバナー">
+                        <div class="works__hover">
+                            <p class="works__topic">アイスクリームショップ「期間限定フレーバー」<br>SNS掲載用限定商品告知バナー</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+            <li class="works__item" data-category="website">
+                <div class="works__card">
+                    <a href="works-detail03.html">
+                        <img class="works__img" src="./images/mockup03.png" alt="美容室LP">
+                        <div class="works__hover">
+                            <p class="works__topic">美容室「LIFE hair design」<br>LP型コーポレートサイト</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+            <li class="works__item" data-category="website">
+                <div class="works__card">
+                    <a href="works-detail04.html">
+                        <img class="works__img" src="./images/mockup04.png" alt="カフェLP">
+                        <div class="works__hover">
+                            <p class="works__topic">カフェ「DESIGN CAFE」design」<br>LP型コーポレートサイト</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+            <li class="works__item" data-category="website">
+                <div class="works__card">
+                    <a href="works-detail05.html">
+                        <img class="works__img" src="./images/mockup05.png" alt="すぐ食べLP">
+                        <div class="works__hover">
+                            <p class="works__topic">宅配野菜サービス「すぐ食べ」design」<br>LPサイト</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+            <li class="works__item" data-category="banner">
+                <div class="works__card">
+                    <a href="works-detail06.html">
+                        <img class="works__img" src="./images/mockup06.png" alt="Amazon商品画像">
+                        <div class="works__hover">
+                            <p class="works__topic">株式会社 レトロスペクト様<br>Amazon商品画像</p>
+                        </div>
+                    </a>
+                </div>
+            </li>
+        </ul>
+    </div>
+<!-- footer -->
+<div class="footer__wave">
+    <img src="./images/footer_bg.svg" alt="">
+</div>
+</main>
+<footer id="footer" class="footer">
+    <div class="footer__in">
+        <h1 class="footer__logo">
+            <a href="index.html">
+                <img src="./images/logo_footer.png" alt="ロゴ">
+            </a>
+        </h1>
+        <nav class="footer__nav">
+            <ul class="footer__list">
+                <li class="footer__item"><a href="index.html">Home</a></li>
+                <li class="footer__item"><a href="about.html">About</a></li>
+                <li class="footer__item"><a href="works.html">Works</a></li>
+            </ul>
+        </nav>
+        <div class="footer__contact">
+            <p class="footer__txt">
+                小さな出会いが、<br>
+                新しい何かのはじまりになりますように。
+            </p>
+            <div class="footer__icon">
+                <a class="footer__sns" href="">
+                    <img src="./images/ig.png" alt="インスタグラムアイコン">
+                </a>
+                <a class="footer__mail" href="">
+                    <img src="./images/mail.png" alt="メールアイコン">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div>
+        <p class="copy"><small>&copy;2026 KOJIKOTO design</small></p>
+    </div>
+</footer>
+</body>
+</html>

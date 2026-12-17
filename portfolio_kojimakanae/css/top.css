@@ -1,62 +1,8 @@
 @charset "utf-8";
-
-:root{
-    --primary-color: #6E8B9B;
-    --secondaly-color: #203744;
-    --primary-text-color: #EFEEEC;
-}
-
-body{
-    font-family:'Zen Kaku Gothic New',sans-serif;
-    color: #332B2F;
-    line-height: 2;
-    background-color: #EFEEEC;
-}
-
-/*===========
-common
-===========*/
-.section-topic__initial{
-    font-family: "Yuji Hentaigana Akebono", serif;
-    font-size: 48px;
-}
-
-.section-topic{
-    font-family: "Marcellus", serif;
-    font-size: 32px;
-    position: relative;
-    display: table;
-    margin: 0 auto;
-}
-
-.section-topic::after{
-    content: "";
-    background-image: url("../images/yellow_parts.png");
-    position: absolute;
-    top: 30px;
-    right: -25px;
-    width: 19px;
-    height: 19px;
-    background-size: contain;
-    background-repeat: no-repeat;
-}
-
-.btn{
-    font-family: "Marcellus", serif;
-    padding: 10px 40px;
-    color: var(--primary-text-color);
-    background-color: var(--primary-color);
-    border-radius: 2px;
-}
-
-section{
-    margin-top: 160px;
-}
-
 /*===========
 header
 ===========*/
-.header__nav{
+.header--top .header__nav{
     padding: 2.7%;
     justify-content: space-between;
     display: flex;
@@ -65,25 +11,17 @@ header
     z-index: 9999;
     width: 100%;
     box-sizing: border-box;
+    background-color: transparent;
 } 
 
-.header__list{
+.header--top .header__list{
     display: flex;
     gap: 40px;
 }
 
-.header__item{
+.header--top .header__item{
     font-family: "Marcellus", serif;
     color: var(--primary-text-color);
-}
-
-.header__sns img{
-    width: 34px;
-}
-
-.header__hamburger,
-.header__nav--sp{
-    display: none;
 }
 
 /*===========
@@ -164,14 +102,20 @@ mainVisual
 /*===========
 about
 ===========*/
+.about__in{
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 85%;
+}
+
 .about__image{
-    width: 20%;
-    margin: 106px 8.1% 59px 64px;
+    width: 27.4%;
+    margin: 106px 11.7% 59px 6.4%;
 }
 
 .about__content{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     margin-top: 80px;
     align-items: center;
 }
@@ -191,12 +135,18 @@ about
 .about__btn {
     display: block;
     width: fit-content;
-    margin: 21px 15% 0 auto;
+    margin: 21px 0 0 auto;
 }
 
 /*===========
 skills
 ===========*/
+.skills__in{
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 85%;
+}
+
 .skills__list{
     display: flex;
     justify-content: center;
@@ -224,7 +174,6 @@ skills
 
 .skills__txt{
     margin: 16px 13% 0;
-    width: 320px;
 }
 
 .skills__tools{
@@ -267,7 +216,7 @@ contact
 }
 
 .contact-form{
-    margin: 80px auto;
+    margin: 80px auto 0;
     max-width: 643px;
 }
 
@@ -305,84 +254,4 @@ contact
 .submit {
     text-align: center;
     margin-top: 80px;
-}
-
-/*===========
-footer
-===========*/
-.footer{
-    background-image: url(../images/footer_bg.svg);
-    background-repeat: no-repeat;
-}
-
-.footer__in{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.footer__txt{
-    color: var(--primary-text-color);
-}
-
-.footer__logo{
-    display: flex;
-    justify-content: center;
-}
-
-.footer__logo img{
-    width: 321px;
-}
-
-.footer__list {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-}
-
-.footer__item{
-    color: var(--primary-text-color);
-    font-family: "Marcellus", serif;
-}
-
-.footer__contact img{
-    width: 34px;
-}
-
-.footer__contact {
-    text-align: center;
-}
-
-.footer__icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 80px;
-    margin-top: 32px;
-}
-
-.copy{
-    color: var(--primary-text-color);
-    font-family: "Marcellus", serif;
-    text-align: center;
-    font-size: 12px;
-    padding: 16px;
-    background-color: var(--secondaly-color);
-}
-
-.footer__logo,
-.footer__nav {
-    border-right: 1px solid var(--primary-text-color);
-}
-
-.about,
-.skills,
-.works,
-.contact {
-    background-image:
-        url("../images/terrazzo_bg.svg"),
-        url("../images/terrazzo_bg.svg");
-    background-repeat: repeat-y, repeat-y;
-    background-position: left top, right top;
-    background-size: 5.5% auto, 5.5% auto;
 }

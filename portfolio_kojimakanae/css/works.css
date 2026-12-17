@@ -1,0 +1,72 @@
+@charset "utf-8";
+/*===========
+filter
+===========*/
+.filter{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.filter button{
+    transition: 0.3s;
+}
+
+.filter button:hover{
+    text-decoration-line: underline;
+    text-decoration-color: var(--primary-color)
+}
+
+.filter button.active{
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/*===========
+works list
+===========*/
+.works__list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 384px), 1fr));
+    gap: 48px;
+    margin: 80px auto 0;
+    max-width: 1248px;
+    width: 90%;
+}
+
+.works__img{
+    width: 100%;
+    max-width: 384px;
+    background-color: #ffffff;
+    display: block;
+}
+
+.works__card a {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 384px;
+}
+
+.works__hover {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(32, 55, 68, 0.6);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.works__card a:hover .works__hover {
+    opacity: 1;
+}
+
+.works__topic{
+    font-family: "Zen Old Mincho",serif;
+    color: #EFEEEC;
+    font-weight: 600;
+    text-align: center;
+}

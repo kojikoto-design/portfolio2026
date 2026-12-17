@@ -1,0 +1,208 @@
+@charset "utf-8";
+
+:root{
+    --primary-color: #6E8B9B;
+    --secondaly-color: #203744;
+    --primary-text-color: #EFEEEC;
+}
+
+body{
+    font-family:'Zen Kaku Gothic New',sans-serif;
+    color: #332B2F;
+    line-height: 2;
+    background-color: #EFEEEC;
+}
+
+/*===========
+common
+===========*/
+/* section */
+.section-topic__initial{
+    font-family: "Yuji Hentaigana Akebono", serif;
+    font-size: 48px;
+}
+
+.section-topic{
+    font-family: "Marcellus", serif;
+    font-size: 32px;
+    position: relative;
+    display: table;
+    margin: 0 auto;
+}
+
+.section-topic::after{
+    content: "";
+    background-image: url("../images/yellow_parts.png");
+    position: absolute;
+    top: 30px;
+    right: -25px;
+    width: 19px;
+    height: 19px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+section{
+    padding-top: 160px;
+}
+
+/* btn */
+.btn{
+    font-family: "Marcellus", serif;
+    padding: 10px 40px;
+    color: var(--primary-text-color);
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* 下層ページ見出し */
+.topic{
+    margin: 168px auto;
+    text-align: center;
+}
+
+.topic__title::before {
+    content: "";
+    position: absolute;
+    background-image: url("../images/topic_terrazzo.svg");
+    width: 41px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    left: -51px;
+    top: 13px;
+}
+
+.topic__title {
+    font-family: "Marcellus", serif;
+    font-size: 80px;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    position: relative;
+    display: inline-block;
+}
+
+.topic__subtitle{
+    font-family: "Zen Old Mincho",serif;
+    margin-top: -45px;
+}
+
+.topic__subtitle span{
+    font-family: "Marcellus", serif;
+}
+
+/*===========
+header
+===========*/
+.header__nav{
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 2.7% 32px;
+    align-items: center;
+}
+
+.header__list{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header__item{
+    font-family: "Marcellus", serif;
+    color: var(--primary-text-color);
+}
+
+.header__sns img{
+    width: 34px;
+}
+
+.header__hamburger,
+.header__nav--sp{
+    display: none;
+}
+
+/*===========
+footer
+===========*/
+.footer{
+    background-color: var(--primary-color);
+}
+
+.footer__wave img{
+    width: 100%;
+    margin-top: 160px;
+}
+
+.footer__in{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-bottom: 27px;
+}
+
+.footer__txt{
+    color: var(--primary-text-color);
+    padding: 8px;
+}
+
+.footer__logo{
+    display: flex;
+    justify-content: center;
+}
+
+.footer__logo img{
+    width: 321px;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer__item{
+    color: var(--primary-text-color);
+    font-family: "Marcellus", serif;
+}
+
+.footer__contact img{
+    width: 34px;
+}
+
+.footer__contact {
+    text-align: center;
+    margin-top: 48px;
+}
+
+.footer__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 32px;
+}
+
+.copy{
+    color: var(--primary-text-color);
+    font-family: "Marcellus", serif;
+    text-align: center;
+    font-size: 12px;
+    padding: 16px;
+    background-color: var(--secondaly-color);
+}
+
+.footer__logo,
+.footer__nav {
+    border-right: 1px solid var(--primary-text-color);
+    padding: 38px 0 26px 0;
+}
+
+/* bg */
+.main__area {
+    background-image:
+        url("../images/terrazzo_bg.svg"),
+        url("../images/terrazzo_bg.svg");
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: 5.5% auto, 5.5% auto;
+}
